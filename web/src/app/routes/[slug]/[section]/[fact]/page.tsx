@@ -16,6 +16,8 @@ import { isSection, SECTION_NAMES } from "@/lib/sections";
 import { SITE_URL } from "@/lib/site";
 import { getRouteView } from "@/server/route-view";
 import { PackingRow } from "@/components/route/route-parts";
+import { ShopNeed } from "@/components/shop-link";
+import { factShopNeed } from "@/lib/fact-shop";
 
 // One fact has an address of its own, so it can be pasted into a chat group. Made when first asked for.
 export const revalidate = 3600;
@@ -65,6 +67,9 @@ export default async function FactPage(props: PageProps<"/routes/[slug]/[section
   const near = list.slice(from, from + 2 * NEIGHBOURS + 1).filter((v) => v.slug !== f.slug);
   const cut = near.length < list.length - 1;
   const fuel = f.section === "fuel";
+  // The one thing to buy that answers this fact's problem, where there is one: under the answer, never above it.
+  const need = factShopNeed(f, view.route);
+  const offer = need ? view.shop.offers[need.item] : undefined;
 
   return (
     <div className="flex flex-col gap-3">
@@ -94,6 +99,11 @@ export default async function FactPage(props: PageProps<"/routes/[slug]/[section
         <FactBody view={f} as="h1" />
         {f.report ? <FactButtons view={f} /> : null}
       </article>
+      {need && offer ? (
+        <ShopNeed offers={[offer]} from={need.from} disclosure={view.shop.disclosure}>
+          {need.reason}
+        </ShopNeed>
+      ) : null}
 
       {near.length > 0 ? (
         <section className="flex flex-col gap-2">

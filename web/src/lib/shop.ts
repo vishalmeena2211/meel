@@ -15,7 +15,19 @@ import type { ShopFile, ShopOffer } from "./types";
 */
 
 /** Where a shop link was shown. "page" is what links carried before 23 November 2026; none is shown with it now. */
-export const SHOP_FROM = ["page", "youtube", "packing", "fuel-check", "altitude", "daylight", "road"] as const;
+export const SHOP_FROM = [
+  "page",
+  "youtube",
+  "packing",
+  "fuel-check",
+  "altitude",
+  "daylight",
+  "road",
+  // On a single fact's page (fact-shop.ts): a helmet rule, a ferry, a pump with a long way to the next one.
+  "rule",
+  "ferry",
+  "pump",
+] as const;
 export type ShopFrom = (typeof SHOP_FROM)[number];
 
 /** The one place a link comes from outside Meel's pages, so it can only be counted by /go/ itself. */
