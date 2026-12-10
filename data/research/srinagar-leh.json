@@ -426,7 +426,7 @@
         "connected": null,
         "open_to_motorcycles": "2026-04",
         "closed": null,
-        "note": "The pass stayed open past 28 February 2026 for the first time. Civilian and tourist traffic from mid-April; two-way by June. Motorcycles are not named in any source. First autumn snow on Zoji La on 14 October. The 15 October advisory still let light vehicles cross both ways until 13:00, weather permitting, with anti-skid chains advised.",
+        "note": "The pass stayed open past 28 February 2026 for the first time. Civilian and tourist traffic from mid-April; two-way by June. Motorcycles are not named in any source. First autumn snow on Zoji La on 14 October. The 15 October advisory still let light vehicles cross both ways until 13:00, weather permitting, with anti-skid chains advised. Snow shut Zoji La for three days in early December; one-way traffic for light vehicles resumed on 6 December after snow clearance by the Border Roads Organisation. No winter closure order found by 10 December 2026.",
         "sources": [
           {
             "url": "https://kashmirlife.net/jammu-srinagar-highway-traffic-police-issues-fresh-advisory-456699/",
@@ -467,6 +467,14 @@
             "opened": true,
             "source_date": "2026-08-06",
             "accessed": "2026-09-28"
+          },
+          {
+            "url": "https://kashmirobserver.net/2026/12/07/srinagar-leh-highway-reopens-after-3-day-closure/",
+            "title": "Srinagar-Leh Highway Reopens After 3-Day Closure (Kashmir Observer)",
+            "kind": "news",
+            "opened": true,
+            "source_date": "2026-12-07",
+            "accessed": "2026-12-10"
           }
         ]
       },
