@@ -545,9 +545,17 @@
         "year": 2026,
         "connected": "2026-04",
         "open_to_motorcycles": null,
-        "closed": null,
-        "note": "Open to four-wheel-drive vehicles on 12 March, blocked again on 15 March, four-wheel-drive only from 25 April. District formally opened it on 10 May. No source names motorcycles. On 11 October heavy snow stranded riders near Shinku La; police brought them down and the district shut the road from Darcha to two-wheelers. On 15 October it was listed as closed by snow. The same day the Prime Minister dedicated the Nimmu–Padum–Darcha road; reports do not call it all-weather.",
+        "closed": "2026-11",
+        "note": "Open to four-wheel-drive vehicles on 12 March, blocked again on 15 March, four-wheel-drive only from 25 April. District formally opened it on 10 May. No source names motorcycles. On 11 October heavy snow stranded riders near Shinku La; police brought them down and the district shut the road from Darcha to two-wheelers. On 15 October it was listed as closed by snow. The same day the Prime Minister dedicated the Nimmu–Padum–Darcha road; reports do not call it all-weather. On 13 November police stopped all vehicles for Shinku La at Darcha after fresh snow, and on 4 December the district still listed Darcha to Shinku La as closed. No formal winter order found by 10 December 2026.",
         "sources": [
+          {
+            "url": "https://www.tribuneindia.com/news/himachal/snowfall-shuts-key-routes-in-himachals-lahaul-spiti/",
+            "title": "Snowfall shuts key routes in Himachal's Lahaul-Spiti (The Tribune)",
+            "kind": "news",
+            "opened": true,
+            "source_date": "2026-12-05",
+            "accessed": "2026-12-10"
+          },
           {
             "url": "https://www.tribuneindia.com/news/himachal/stranded-amid-snowfall-tourists-bikers-rescued-from-shinku-la-top/",
             "title": "Stranded amid snowfall, tourists & bikers rescued from Shinku La Top",
@@ -587,6 +595,14 @@
             "opened": true,
             "source_date": "2026-05-10",
             "accessed": "2026-09-28"
+          },
+          {
+            "url": "https://ddindia.co.in/2026/11/fresh-snowfall-makes-roads-unsafe-in-himachals-lahaul-spiti-traffic-halted-on-routes-to-shinkula-baralacha-kunzum-passes/",
+            "title": "Fresh snowfall makes roads unsafe in Lahaul-Spiti; traffic halted on routes to Shinkula, Baralacha, Kunzum passes (DD India)",
+            "kind": "news",
+            "opened": true,
+            "source_date": "2026-11-13",
+            "accessed": "2026-12-10"
           }
         ]
       },

@@ -623,9 +623,17 @@
         "year": 2026,
         "connected": "2026-05",
         "open_to_motorcycles": null,
-        "closed": null,
-        "note": "Light four-wheel-drive vehicles allowed by 20 May. An unopened blog page gives 12 May. Season still running on 28 September 2026. Snow from 11 October: police stopped traffic over Kunzum La, and on 15 October the district listed Gramphu to Batal as closed by snow. No winter closure order found by 15 October.",
+        "closed": "2026-12-08",
+        "note": "Light four-wheel-drive vehicles allowed by 20 May. An unopened blog page gives 12 May. Season still running on 28 September 2026. Snow from 11 October: police stopped traffic over Kunzum La, and on 15 October the district listed Gramphu to Batal as closed by snow. No winter closure order found by 15 October. On 13 November police stopped vehicles for Kunzum La at Losar and closed the road from Gramphu towards Chhatru after fresh snow. On 4 December the district listed Losar to Batal and Gramphu to Batal as closed, with the Kaza side open up to Losar. On 8 December it banned all vehicles from Rohtang Pass to Gramphu, the Manali end of the circuit, until further orders.",
         "sources": [
+          {
+            "url": "https://www.tribuneindia.com/news/himachal/rohtang-gramphu-darcha-sarchu-roads-in-lahaul-closed-to-traffic/",
+            "title": "Rohtang-Gramphu & Darcha-Sarchu roads in Lahaul closed to traffic (The Tribune)",
+            "kind": "news",
+            "opened": true,
+            "source_date": "2026-12-09",
+            "accessed": "2026-12-10"
+          },
           {
             "url": "https://www.amarujala.com/shimla/lahaul-spiti-snowfall-darcha-shinkula-gramphoo-batal-road-closed-october-15-2026-2026-10-15",
             "title": "Lahaul-Spiti snowfall: Darcha, Shinku La and Gramphu–Batal roads closed (Amar Ujala)",
@@ -659,12 +667,20 @@
             "accessed": "2026-09-28"
           },
           {
-            "url": "https://highdairies.com/kunzum-pass-open-now/",
-            "title": "Kunzum Pass open now",
-            "kind": "blog",
-            "opened": false,
-            "source_date": null,
-            "accessed": "2026-09-28"
+            "url": "https://www.tribuneindia.com/news/himachal/snowfall-shuts-key-routes-in-himachals-lahaul-spiti/",
+            "title": "Snowfall shuts key routes in Himachal's Lahaul-Spiti (The Tribune)",
+            "kind": "news",
+            "opened": true,
+            "source_date": "2026-12-05",
+            "accessed": "2026-12-10"
+          },
+          {
+            "url": "https://ddindia.co.in/2026/11/fresh-snowfall-makes-roads-unsafe-in-himachals-lahaul-spiti-traffic-halted-on-routes-to-shinkula-baralacha-kunzum-passes/",
+            "title": "Fresh snowfall makes roads unsafe in Lahaul-Spiti; traffic halted on routes to Shinkula, Baralacha, Kunzum passes (DD India)",
+            "kind": "news",
+            "opened": true,
+            "source_date": "2026-11-13",
+            "accessed": "2026-12-10"
           }
         ]
       }
